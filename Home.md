@@ -10,3 +10,6 @@ Therefore we need two Checkboxes per container. We need two checkboxes:
 * Warehouse Person: Ready
 
 Ready will get removed when something in the box changes. That means Add/Delete, Destination, Repair, Expiring date, Labels etc
+
+How to assign items:
+Start: No Drag and drop. Swiping opens a Dialog: To Container, Amount
