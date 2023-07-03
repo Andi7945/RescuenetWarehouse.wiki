@@ -6,7 +6,7 @@ We will have two different actors:
  * Packer
 
 Therefore we need two Checkboxes per container. We need two checkboxes:
-Planning Person: Deploying
-Warehouse Person: Ready
+* Planning Person: Deploying
+* Warehouse Person: Ready
 
 Ready will get removed when something in the box changes. That means Add/Delete, Destination, Repair, Expiring date, Labels etc
