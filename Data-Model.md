@@ -16,8 +16,8 @@
 * value
 * notes
 * []signs
-- UN Number
-- label path
+ - UN Number
+ * label path
 - instructions
 - remarks
 - sds path
