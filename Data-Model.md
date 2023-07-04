@@ -16,12 +16,12 @@
 * value
 * notes
 * []signs
-> UN Number
-> label path
-> instructions
-> remarks
-> sds path
-> []other documents
+- UN Number
+- label path
+- instructions
+- remarks
+- sds path
+- []other documents
 
 ### Container
 
