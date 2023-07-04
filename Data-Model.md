@@ -17,6 +17,7 @@
 * sku
 * value
 * notes
+* amount
 * []signs
   * UN Number
   * image path
