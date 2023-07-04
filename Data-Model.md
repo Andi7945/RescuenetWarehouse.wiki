@@ -14,6 +14,7 @@
 * type
 * supplier
 * website
+* sku
 * value
 * notes
 * []signs
