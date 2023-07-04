@@ -6,6 +6,7 @@
 * rescue net id
 * image path
 * description
+* weight
 * []expiring dates
 * operational status
 * manufacturer
