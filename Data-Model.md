@@ -17,13 +17,20 @@
 * notes
 * []signs
   * UN Number
-  * label path
+  * image path
   * instructions
   * remarks
   * sds path
   * []other documents
 
 ### Container
+* id
+* name
+* type
+* image path
+* sequential build
+* module destination
+* current location
 
 ### Assignments
 * item id
